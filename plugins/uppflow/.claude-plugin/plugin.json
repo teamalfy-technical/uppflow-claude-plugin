@@ -1,0 +1,22 @@
+{
+  "name": "uppflow",
+  "version": "0.2.1",
+  "description": "Connect Claude to UppFlow: set up your workspace from Claude and let your AI agents report their runs, tasks, signals and work to UppFlow.",
+  "author": {
+    "name": "UppFlow",
+    "email": "info@uppflow.ai",
+    "url": "https://uppflow.ai"
+  },
+  "homepage": "https://uppflow.ai",
+  "license": "MIT",
+  "keywords": [
+    "uppflow",
+    "kpi",
+    "okr",
+    "tasks",
+    "ai-agents",
+    "company-brain"
+  ],
+  "repository": "https://github.com/teamalfy-technical/uppflow-claude-plugin",
+  "privacyPolicyUrl": "https://uppflow.ai/privacy-policy"
+}
