@@ -1,0 +1,20 @@
+{
+  "name": "uppflow",
+  "owner": {
+    "name": "UppFlow",
+    "email": "info@uppflow.ai"
+  },
+  "metadata": {
+    "description": "UppFlow for Claude: run your company from Claude, with KPIs, tasks, signals and your AI team in UppFlow.",
+    "version": "0.2.1"
+  },
+  "plugins": [
+    {
+      "name": "uppflow",
+      "source": "./plugins/uppflow",
+      "description": "Connect Claude to UppFlow: set up your workspace from Claude and let your AI agents report their runs, tasks, signals and work to UppFlow.",
+      "version": "0.2.1",
+      "category": "productivity"
+    }
+  ]
+}
